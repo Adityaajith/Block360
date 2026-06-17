@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Block360",
+    "slug": "b360",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1A8F4E"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.blcok360.b360"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Block360 to access photos to scan receipts.",
+          "cameraPermission": "Allow Block360 to use the camera to scan receipts."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e3002608-ce64-42b4-8d75-fb393ada6489"
+      }
+    },
+    "owner": "blcok360"
+  }
+}
